@@ -1,0 +1,37 @@
+name: Update Cristor IPTV Playlist
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate and health-check playlist
+        run: python3 update_playlist.py
+
+      - name: Commit updated playlist if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u playlist_lite.m3u channels.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: auto-update IPTV playlist ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

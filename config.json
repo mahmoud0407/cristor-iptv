@@ -1,0 +1,89 @@
+{
+  "playlist_name": "Cristor Free IPTV",
+  "total_max_channels": 400,
+  "exclude_keywords": [
+    "[Geo-blocked]",
+    "[Not 24/7]",
+    "[Offline]"
+  ],
+  "health_check": {
+    "enabled": true,
+    "timeout_seconds": 5,
+    "max_workers": 20,
+    "verify_m3u8_content": true
+  },
+  "sources": [
+    {
+      "name": "Algeria",
+      "url": "https://iptv-org.github.io/iptv/countries/dz.m3u",
+      "max_channels": 30,
+      "health_check": true
+    },
+    {
+      "name": "Arabic",
+      "url": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+      "max_channels": 100,
+      "health_check": true
+    },
+    {
+      "name": "Saudi Arabia",
+      "url": "https://www.free-codecs.com/tv/sa.m3u",
+      "max_channels": 35,
+      "health_check": false
+    },
+    {
+      "name": "Egypt",
+      "url": "https://www.free-codecs.com/tv/eg.m3u",
+      "max_channels": 20,
+      "health_check": false
+    },
+    {
+      "name": "Morocco",
+      "url": "https://www.free-codecs.com/tv/ma.m3u",
+      "max_channels": 15,
+      "health_check": false
+    },
+    {
+      "name": "Sports",
+      "url": "https://www.free-codecs.com/tv/sports.m3u",
+      "max_channels": 50,
+      "health_check": false
+    },
+    {
+      "name": "Kids",
+      "url": "https://www.free-codecs.com/tv/kids.m3u",
+      "max_channels": 40,
+      "health_check": false
+    },
+    {
+      "name": "Documentary",
+      "url": "https://www.free-codecs.com/tv/documentary.m3u",
+      "max_channels": 30,
+      "health_check": false
+    },
+    {
+      "name": "Movies",
+      "url": "https://www.free-codecs.com/tv/movies.m3u",
+      "max_channels": 30,
+      "health_check": false
+    },
+    {
+      "name": "News",
+      "url": "https://www.free-codecs.com/tv/news.m3u",
+      "max_channels": 30,
+      "health_check": false
+    },
+    {
+      "name": "Religious",
+      "url": "https://www.free-codecs.com/tv/religious.m3u",
+      "max_channels": 25,
+      "health_check": false
+    },
+    {
+      "name": "France",
+      "url": "https://www.free-codecs.com/tv/fr.m3u",
+      "max_channels": 40,
+      "health_check": false
+    }
+  ]
+}
