@@ -155,8 +155,14 @@ http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabic",Arryadia (720p)
 http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 group-title="Arabic",Asharq Discovery (1080p)
+https://live-discovery.asharq.com/asharq.m3u8
+#EXTINF:-1 group-title="Arabic",Asharq Documentary (1080p)
+https://live-documentary.asharq.com/asharq.m3u8
 #EXTINF:-1 group-title="Arabic",Asharq News (1080p)
 https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1 group-title="Arabic",Asharq Radio (1080p)
+https://live-radio.asharq.com/asharq.m3u8
 #EXTINF:-1 group-title="Arabic",Asil TV (576p)
 https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 group-title="Arabic",Assirat TV (576p)
@@ -193,8 +199,6 @@ https://cnbc-live.akamaized.net/cnbc/master.m3u8
 https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 group-title="Arabic",Dijlah TV (1080p)
 https://ghaasiflu.online/Dijlah/index.m3u8
-#EXTINF:-1 group-title="Arabic",Disney Channel EMEA (576p)
-http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 group-title="Arabic",Dr Pal TV (720p)
 https://stream.cisk.tech/drpal/index.m3u8
 #EXTINF:-1 group-title="Arabic",DW Arabic (1080p)
@@ -207,12 +211,10 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 #EXTINF:-1 group-title="Arabic",Elyssa TV (1080p)
 https://tv.elyssatv.com/live/master.m3u8
-#EXTINF:-1 group-title="Arabic",Fairuz (1080p)
-https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
-#EXTINF:-1 group-title="Arabic",Falastini TV (1080p)
-https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 #EXTINF:-1 group-title="Saudi Arabia",Al Arabiya English (1080p)
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:-1 group-title="Saudi Arabia",Fairuz (1080p)
+https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 #EXTINF:-1 group-title="Saudi Arabia",Iqraa Africa & Europe (1080p)
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 #EXTINF:-1 group-title="Saudi Arabia",Iqraa Quran (1080p)
@@ -379,10 +381,10 @@ http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 group-title="Sports",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
-#EXTINF:-1 group-title="Sports",DAZN Heldinnen x Pluto TV
-https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 #EXTINF:-1 group-title="Sports",DD Sports (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 group-title="Sports",DD Sports HD (1080p)
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 group-title="Kids",3ABN Kids (720p)
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids",4 Fun Kids (576i)
@@ -415,8 +417,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/play
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1 group-title="Kids",Avatar (Sweden)
 https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
-#EXTINF:-1 group-title="Kids",Avatar: La Leyenda de Aang
-https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
+#EXTINF:-1 group-title="Kids",Avatar: A lenda de Aang
+https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
 #EXTINF:-1 group-title="Kids",Baby Shark TV (1080p)
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Kids",Baby Time (576p)
@@ -427,8 +429,6 @@ http://186.33.57.100:8000/play/a1i2/index.m3u8
 http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
 #EXTINF:-1 group-title="Kids",Balapan HD (1080p)
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 group-title="Kids",Balapan International (1080p)
-https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 group-title="Kids",Balastan
 https://stream.utrk.kg/tv/balastan/playlist.m3u8
 #EXTINF:-1 group-title="Kids",BeJoy.kids (1080p)
@@ -439,6 +439,8 @@ http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 group-title="Kids",Boom (576p)
 https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
+#EXTINF:-1 group-title="Kids",Boomerang (France) HD (720p)
+http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 group-title="Kids",Boomerang (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 #EXTINF:-1 group-title="Kids",Boomerang (United States) (720p)
